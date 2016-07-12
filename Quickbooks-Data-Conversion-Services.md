@@ -18,7 +18,7 @@ There are a host of issues, when the user wants to open a QuickBooks Enterprise 
 We achieve 100% accuracy in our QuickBooks Data Conversion software, [from](https://en.wikipedia.org/wiki/QuickBooks) **QuickBooks Enterprise to QuickBooks Pro/Premier/Mac software**. The conversion revolves around service subscriptions with Intuit and the payroll services too. Conversions of the files happens during the holidays or weekends.
 , so as to facilitate the users with a reduced downtime as well as working within the schedules of your business. One needs to remove the multi-currency feature, before the conversion takes place into the QuickBooks Premier/Pro, Mac or Online. 
 
-Previous Article on **QuickBooks** - [https://github.com/qboffers/Quickbooks/wiki/QuickBooks-Online-Services](https://github.com/qboffers/Quickbooks/wiki/QuickBooks-Online-Services)
+Previous Article on **QuickBooks Services** - [https://github.com/qboffers/Quickbooks/wiki/QuickBooks-Online-Services](https://github.com/qboffers/Quickbooks/wiki/QuickBooks-Online-Services)
 
 ### Who do we at all need to downgrade from QuickBooks Enterprise to Pro/Premier/Mac or Online ?
 
