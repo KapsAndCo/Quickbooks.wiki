@@ -12,7 +12,7 @@ There are however, many occasions, when you need not contact the technical suppo
 	
 **Auto Recovery** - QuickBooks Auto Data Recovery is one of the tools, that can recover data in the damaged        files. 	This is particularly helpful, when you just now, want to recover your data. 
 	
-**File Doctor **- This tool has to be used, when you are unable to open the company file, or fix an error. 
+**File Doctor** - This tool has to be used, when you are unable to open the company file, or fix an error. 
 	
 **Password Reset Tool** - In the circumstance of lost or forgotten password, or even when you are unable to access the company file due to lack of the administrator password, this tool need to be used. 
 
@@ -43,4 +43,4 @@ United States
 Wilmington, Delaware 19807 USA
 Call Us: (302) 304-8586
 Fax : (866) 358-2325
-_**QuickBooks Support Services Toll Free Helpline Numbers (844)763-5794 **_
+_**QuickBooks Support Services Toll Free Helpline Numbers (844)763-5794**_
