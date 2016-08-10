@@ -47,7 +47,7 @@ Customization of financial reports
 
 Default customized reports are available with QuickBooks, so that financial data can be tracked and analyzed.  As an alternative an existing report can also be customized. 
 
-Related Link - **QBOffers Customer Support** - http://www.qboffers.com/quickbooks-support-quickbooks-help/
+Related Link - **For Quickbooks Support & Help** - https://www.qboffers.com/quickbooks-support-quickbooks-help/
 
 
 There is a tremendous amount of value addition for the clients. Features adding value to QuickBooks Online Services are:
