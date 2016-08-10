@@ -57,11 +57,11 @@ Accurate QuickBooks data
 Collaborate with the company 
 Personalized support from experienced people
 Manual updates and data backups are eliminated 
-Business continuity is assured
+Business continuity is assured.
 
 More about in detail you can [Click Here](https://en.wikipedia.org/wiki/Intuit).
 know more about us -
 For Quickbooks Online Phone Support Number - [click to visit](https://www.qboffers.com/quickbooks-support-quickbooks-help/)
 4023 Kennett Pike #59029
 Wilmington, Delaware 19807 USA
-TollFree Helpline Number (844) 763-5794
+TollFree Helpline Number (844) 763-5794.
