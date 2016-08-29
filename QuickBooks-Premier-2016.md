@@ -22,7 +22,7 @@ To run your business better than ever on your fingertips, [QuickBooks Premier 20
 
 * You can check and pin important points about important vendors or customers.
 
-In this way there is a lot you can do with the help of QuickBooks Premier 2016 to make your daily business tasks performed faster and easier than ever. In case you are facing any issue with the installation of QuickBooks Premier 2016, contact QBOffers for instant technical help for the Premier version. The expert QuickBooks technical team at QBOffers can help you with all related to QuickBooks Premier 2016. For more in detail [click here](https://quickbooks.intuit.com/premier/).
+In this way there is a lot you can do with the help of QuickBooks Premier 2016 to make your daily business tasks performed faster and easier than ever. In case you are facing any issue with the installation of QuickBooks Premier 2016, contact _QBOffers for instant technical help for the Premier version_. The expert QuickBooks technical team at QBOffers can help you with all related to QuickBooks Premier 2016. For more in detail [click here](https://quickbooks.intuit.com/premier/).
 
 Web - https://www.qboffers.com/
 United States
@@ -30,4 +30,4 @@ United States
 Wilmington, Delaware 19807 USA
 Call Us: (302) 304-8586
 Fax : (866) 358-2325
-_**[Support for Quickbooks](https://www.qboffers.com/quickbooks-support-quickbooks-help/) TollFree Helpline Numbers (844)763-5794**_
+_**[Support for Quickbooks](https://www.qboffers.com/quickbooks-support-quickbooks-help/) TollFree Helpline Numbers (844)763-5794**_.
