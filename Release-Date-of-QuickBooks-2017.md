@@ -1,4 +1,4 @@
-Congratulations QuickBooks Users!!! QuickBooks 2017 for the desktop is here!!! As witnessed before by the QuickBooks users, every new version of QuickBooks has come up with better and distinguished features. So is the latest version “QuickBooks 2017” with number of enhancements in the already existing features and number of all new features. Counting the DOS version, [release date](https://quickbooks.intuit.com/) and QuickBooks 2017 is the 25th version. 
+Congratulations QuickBooks Users!!! QuickBooks 2017 for the desktop is here!!! As witnessed before by the QuickBooks users, every new version of QuickBooks has come up with better and distinguished features. So is the latest version “QuickBooks 2017” with number of enhancements in the already existing features and number of all new features. Counting the DOS version, [QuickBooks 24 version have been released till date](https://quickbooks.intuit.com/) and QuickBooks 2017 is the 25th version. 
 
 At Accountex 2016, Charlie Russell will be presenting the topical developments in QuickBooks and the session. Around, 22nd of September, 2016 the QuickBooks 2017 version would be available for its users.
 
