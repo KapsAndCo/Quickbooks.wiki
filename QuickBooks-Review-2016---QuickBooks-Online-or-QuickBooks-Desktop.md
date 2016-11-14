@@ -4,7 +4,7 @@ Though, there is neither clear nor certain answer to this question, a better und
  
 Many accounting experts encourage the use of QuickBooks Online over QuickBooks Desktop, as they opine that QuickBooks online being cloud based, is actually more user friendly, easy to use and competent.  Nevertheless, there are accountants who resolve that QuickBooks online is inefficient and lacks in features.
 
-[Official website](https://quickbooks.intuit.com/) -  **https://quickbooks.intuit.com/**
+Official website -  **https://quickbooks.intuit.com/**
  
 Let us have a look over the prevailing scoop about QuickBooks Desktop and QuickBooks online.
 
