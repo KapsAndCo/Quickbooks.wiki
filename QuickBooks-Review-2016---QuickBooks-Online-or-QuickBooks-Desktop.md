@@ -25,7 +25,6 @@ Online version.
 As a QuickBooks Desktop user you might be already paying for its support and if you plan to go for automatic back up, automatic bank connection and cloud hosting benefits, you will have to pay extra. So, you may plan to scratch back some of the features for the cost you have to pay for these features. However, all such features are inclusive in
 Online version.
 
-**Previous Article** - [https://github.com/qboffers/Quickbooks/wiki/Release-Date-of-QuickBooks-2017](https://github.com/qboffers/Quickbooks/wiki/Release-Date-of-QuickBooks-2017)
 
 ## QuickBooks Online offers App feature:
 Being cloud based, QuickBooks Online offers free mobile apps for Android gadgets, iPhone and iPad. Since, the Desktop version gets locally installed, you cannot expect the free apps.
@@ -48,10 +47,10 @@ QuickBooks online comes with more user friendly and easy to use interface. It is
 ### Conclusion:
 As a QuickBooks user you need to understand the fact that both are different versions, so they are different and you need to choose as per your specific business requirement. For example, you know that you need to make data reports, QuickBooks Desktop is the right choice. In case you need to operate from different locations and more than one user need to access the QuickBooks company file, you should opt for QuickBooks Online Version. Thus, you cannot adjudicate, which one is better as all depends on your business` requirement.
 
-Web - https://www.qboffers.com/
+Web - https://kapspro.com/
 United States
-4023 Kennett Pike #59029
-Wilmington, Delaware 19807 USA
-Call Us: (302) 304-8586
-Fax : (866) 358-2325
-_**QBOffers** [Quickbooks Customer Care Support Phone Number](https://www.qboffers.com/quickbooks-support-quickbooks-help/) **+1(844) 763-5794**._
+KapsPro, 465 Fairchild Dr. # 230 
+Mountain View, CA 94043
+Call Us: 1 (844) 463-9712
+Email: info@kapspro.com
+_**quickbooks customer service phone number +1-844-763-5809 TFN**_ 
