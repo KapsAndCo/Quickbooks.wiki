@@ -67,9 +67,3 @@ Mountain View, CA 94043
 Call Us: 1 (844) 463-9712
 Email: info@kapspro.com
 Quickbooks Customer Service +1-844-763-5809 TFN 
-
-https://www.facebook.com/KapsAndCo/
-https://twitter.com/KapsPro
-https://plus.google.com/+Kapspro
-https://www.youtube.com/channel/UCFTkolKOwJ7Dz2-BjBFFxuQ
-https://www.linkedin.com/company/k-a-p-s-&-co
