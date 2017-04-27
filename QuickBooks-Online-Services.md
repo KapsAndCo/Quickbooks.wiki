@@ -1,4 +1,4 @@
-The QuickBooks Online Services from QBOffers brings about the much needed respite and hence a complete peace of mind for the most valued clients. QuickBooks Online services will make your mission-critical data, accessible from anytime and anywhere, with a mere internet connection. QuickBooks Online services lets you run your business in whatever way you want, and tries to make your routine daily tasks simpler in nature. The business finances are kept in one place, so that these can be quickly located from any location. Following are some of the services offered under the Quickbooks Services:
+The QuickBooks Online Services from KapsPro brings about the much needed respite and hence a complete peace of mind for the most valued clients. QuickBooks Online services will make your mission-critical data, accessible from anytime and anywhere, with a mere internet connection. QuickBooks Online services lets you run your business in whatever way you want, and tries to make your routine daily tasks simpler in nature. The business finances are kept in one place, so that these can be quickly located from any location. Following are some of the services offered under the Quickbooks Services:
 
 Conversion from QuickBooks Desktop or any other software
 Setting up of the new company file, while importing lists of vendors, products and customers
@@ -65,5 +65,4 @@ United States
 KapsPro, 465 Fairchild Dr. # 230 
 Mountain View, CA 94043
 Call Us: 1 (844) 463-9712
-Email: info@kapspro.com
 Quickbooks Customer Service +1-844-763-5809 TFN 
