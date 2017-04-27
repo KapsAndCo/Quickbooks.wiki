@@ -23,7 +23,7 @@ To run your business better than ever on your fingertips, QuickBooks Premier 201
 * You can check and pin important points about important vendors or customers.
 
 
-In this way there is a lot you can do with the help of QuickBooks Premier 2016 to make your daily business tasks performed faster and easier than ever. In case you are facing any issue with the installation of QuickBooks Premier 2016, contact _QBOffers for instant technical help for the Premier version_. The expert QuickBooks technical team at QBOffers can help you with all related to QuickBooks Premier 2016. For more in detail [click here](https://quickbooks.intuit.com/premier/).
+In this way there is a lot you can do with the help of QuickBooks Premier 2016 to make your daily business tasks performed faster and easier than ever. In case you are facing any issue with the installation of QuickBooks Premier 2016, contact KapsPro for instant technical help for the Premier version. The expert QuickBooks technical team at KapsPro can help you with all related to QuickBooks Premier 2016. For more in detail [click here](https://quickbooks.intuit.com/premier/).
 
 Web - https://kapspro.com/
 United States
