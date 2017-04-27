@@ -1,4 +1,4 @@
-The QuickBooks Online Services from QBOffers brings about the much needed respite and hence a complete peace of mind for the most valued clients. QuickBooks Online services will make your mission-critical data, accessible from anytime and anywhere, with a mere internet connection. QuickBooks Online services lets you run your business in whatever way you want, and tries to make your routine daily tasks simpler in nature. The business finances are kept in one place, so that these can be quickly located from any location. Following are some of the services offered under the [[Quickbooks Services|https://www.qboffers.com/]]:
+The QuickBooks Online Services from QBOffers brings about the much needed respite and hence a complete peace of mind for the most valued clients. QuickBooks Online services will make your mission-critical data, accessible from anytime and anywhere, with a mere internet connection. QuickBooks Online services lets you run your business in whatever way you want, and tries to make your routine daily tasks simpler in nature. The business finances are kept in one place, so that these can be quickly located from any location. Following are some of the services offered under the Quickbooks Services:
 
 Conversion from QuickBooks Desktop or any other software
 Setting up of the new company file, while importing lists of vendors, products and customers
@@ -47,8 +47,6 @@ Customization of financial reports
 
 Default customized reports are available with QuickBooks, so that financial data can be tracked and analyzed.  As an alternative an existing report can also be customized. 
 
-Related Link - **For Quickbooks Support & Help** - https://www.qboffers.com/quickbooks-support-quickbooks-help/
-
 
 There is a tremendous amount of value addition for the clients. Features adding value to QuickBooks Online Services are:
 Secured anytime-anywhere access
@@ -61,7 +59,17 @@ Business continuity is assured.
 
 More about in detail you can [Click Here](https://en.wikipedia.org/wiki/Intuit).
 know more about us -
-For _**Quickbooks Support Number**_ - [click to visit](https://www.qboffers.com/quickbooks-support-quickbooks-help/)
-4023 Kennett Pike #59029
-Wilmington, Delaware 19807 USA
-TollFree Helpline Number (844) 763-5794.
+For _**Quickbooks Support Number**_ - [click to visit](https://kapspro.com/quickbooks-customer-support.html)
+Web - https://kapspro.com/
+United States
+KapsPro, 465 Fairchild Dr. # 230 
+Mountain View, CA 94043
+Call Us: 1 (844) 463-9712
+Email: info@kapspro.com
+Quickbooks Customer Service +1-844-763-5809 TFN 
+
+https://www.facebook.com/KapsAndCo/
+https://twitter.com/KapsPro
+https://plus.google.com/+Kapspro
+https://www.youtube.com/channel/UCFTkolKOwJ7Dz2-BjBFFxuQ
+https://www.linkedin.com/company/k-a-p-s-&-co
