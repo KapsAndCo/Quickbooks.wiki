@@ -39,5 +39,4 @@ United States
 KapsPro, 465 Fairchild Dr. # 230 
 Mountain View, CA 94043
 Call Us: 1 (844) 463-9712
-Email: info@kapspro.com
 **quickbooks customer support service phone number +1-844-763-5809 TFN **
