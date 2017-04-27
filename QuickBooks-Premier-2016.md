@@ -1,4 +1,4 @@
-To run your business better than ever on your fingertips, [QuickBooks Premier 2016](https://www.qboffers.com/product-category/software/premier-software/) has it all.
+To run your business better than ever on your fingertips, QuickBooks Premier 2016 has it all.
 
 ## Let us have a quick look on the amazing features offered by QuickBooks Premier 2016:
 
@@ -22,14 +22,12 @@ To run your business better than ever on your fingertips, [QuickBooks Premier 20
 
 * You can check and pin important points about important vendors or customers.
 
-**Related Link Quickbooks Mac Support** - https://www.behance.net/gallery/41996243/Intuit-QuickBooks-Mac-Support
 
 In this way there is a lot you can do with the help of QuickBooks Premier 2016 to make your daily business tasks performed faster and easier than ever. In case you are facing any issue with the installation of QuickBooks Premier 2016, contact _QBOffers for instant technical help for the Premier version_. The expert QuickBooks technical team at QBOffers can help you with all related to QuickBooks Premier 2016. For more in detail [click here](https://quickbooks.intuit.com/premier/).
 
-Web - https://www.qboffers.com/
+Web - https://kapspro.com/
 United States
-4023 Kennett Pike #59029
-Wilmington, Delaware 19807 USA
-Call Us: (302) 304-8586
-Fax : (866) 358-2325
-_**[Quickbooks Support](https://www.qboffers.com/quickbooks-support-quickbooks-help/) TollFree Helpline Numbers (844)763-5794**_.
+KapsPro, 465 Fairchild Dr. # 230 
+Mountain View, CA 94043
+Call Us: 1 (844) 463-9712
+[quickbooks support](https://kapspro.com/quickbooks-customer-support.html) +1-844-763-5809 TFN 
