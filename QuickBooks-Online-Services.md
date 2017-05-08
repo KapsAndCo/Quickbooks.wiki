@@ -14,7 +14,7 @@ Conversion from QuickBooks Desktop or any other software
 QuickBooks Desktop data can be converted easily to QuickBooks Online, manageable with just a few clicks.
 
 
-Setting up of the new company file
+**Setting up of the new company file**
 
 It is quite easy to set up the company file in QuickBooks. The company file is added, only after QuickBooks gets installed. Track all of your tax obligations and customers and incomes and expenses, with the company file.
 
