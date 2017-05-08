@@ -22,28 +22,27 @@ It is quite easy to set up the company file in QuickBooks. The company file is a
 Setting up the payroll and support
 Activation of the payroll services is made with an activation key. The Knowledge centre can provide detailed information on the payroll activation. 
 
-
-Budgeting and other features
+**Budgeting and other features**
 
 Monitoring, tracking and comparing expected incomes and expenses with the actual figures are made possible through the budgeting. In order to prepare a budget in QuickBooks,  a budget page is set up with a four-page wizard and the budget values are provided.  
 
 
-Setting up of the chart of accounts
+**Setting up of the chart of accounts**
 
 You can chart anything that is important for your business and can easily create and manage the chart of accounts. The chart of accounts is accessible from any location, so that more work gets done. This is made possible by syncing across the various devices.
 
 
-Setting the sales forms
+**Setting the sales forms**
 
 Add personality and showcase your brand with customized sales forms in QuickBooks. Multiple form templates can be created and saved and used on the sales form. 
 
  
-Training conducted on financial transactions in QuickBooks
+**Training conducted on financial transactions in QuickBooks**
 
 A certified QuickBooks trainer will speed up your learning curve with QuickBooks, while getting trained on financial transactions such as Bills, invoices etc. Avoid all the costly mistakes while entering the transactions with the QuickBooks trainers. 
 
 
-Customization of financial reports
+**Customization of financial reports**
 
 Default customized reports are available with QuickBooks, so that financial data can be tracked and analyzed.  As an alternative an existing report can also be customized. 
 
