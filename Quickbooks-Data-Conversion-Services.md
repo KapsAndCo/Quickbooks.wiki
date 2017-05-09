@@ -24,10 +24,4 @@ The cost of a QuickBooks Pro or a Premier software is much lower, when compared 
 
 The **QuickBooks Data Conversion Services** are marked by some important and useful features. The nature of the services provided are high-value, provided by the qualified and experienced Data Conversion Experts - [KapsPro QuickBooks Services](https://kapspro.com/quickbooks-services.html) , and of highest security levels. The services need to be highly accurate in nature, without any sort of data loss. Our experience will always help you to understand your problem better. We assure that there is a minimum turnaround time, while rendering these services.
 
-know more about us-
-Web - https://kapspro.com/
-United States
-KapsPro, 465 Fairchild Dr. # 230 
-Mountain View, CA 94043
-Call Us: 1 (844) 463-9712
-[quickbooks support phone number](https://kapspro.com/quickbooks-customer-support.html) **+1-844-763-5809 TFN **
+If you need any kind of QuickBooks technical support, You can call QuickBooks support phone number **+1-844-763-5809 TFN **
