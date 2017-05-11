@@ -9,7 +9,7 @@ Setting up of the chart of accounts
 Training conducted on financial transactions (such as Bills, invoices etc)
 Customization of financial reports (such as balance sheet)
 
-Conversion from QuickBooks Desktop or any other software
+**Conversion from QuickBooks Desktop or any other software**
 
 QuickBooks Desktop data can be converted easily to QuickBooks Online, manageable with just a few clicks.
 
@@ -56,12 +56,4 @@ Personalized support from experienced people
 Manual updates and data backups are eliminated 
 Business continuity is assured.
 
-More about in detail you can [Click Here](https://en.wikipedia.org/wiki/Intuit).
-know more about us -
-For _**Quickbooks Support Number**_ - [click to visit](https://kapspro.com/quickbooks-customer-support.html)
-Web - https://kapspro.com/
-United States
-KapsPro, 465 Fairchild Dr. # 230 
-Mountain View, CA 94043
-Call Us: 1 (844) 463-9712
-Quickbooks Customer Service +1-844-763-5809 TFN 
+If you need [QuickBooks support](https://kapspro.com/quickbooks-customer-support.html) call us QuickBooks customer support phone number at : +1-844-763-5809
