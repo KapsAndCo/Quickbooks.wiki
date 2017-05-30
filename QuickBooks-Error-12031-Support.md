@@ -10,7 +10,7 @@ QuickBooks error 12031 usually occurs while you try to update your QuickBooks or
 
 You need to make sure that your internet connection is okay and you have done all the settings.Choose the set up menu, once you are done with the internet settings. 
 
-_For instant QuickBooks error help, you can also consult our quickbooks experts via QuickBooks support phone number +1-844-763-5809 Toll Free._
+_For instant QuickBooks error help, you can also consult our quickbooks experts via [quickbooks support phone number](https://kapspro.com/quickbooks-customer-support.html) +1-844-763-5809 Toll Free._
 
 Since, quickbooks error 12031 also occurs while trying to update the payroll services. To rectify this issue, you should first make sure that your all connections are working fine. After that you should also check the advanced settings of your internet connections.also make sure that SSL 2.0 is fixed properly. However, it is worth considering that, this may cause changes in the internet explorer. 
 
